@@ -1,4 +1,4 @@
-PseudoCode
+Pseudo Code and Explanation
 Start >>
 
 1. int n;
