@@ -16,13 +16,32 @@ Print the lowest number and its position (1-index).
 */
 
 #include <stdio.h>
-#include <math.h>
-#include <string.h>
-
 int main()
 {
-    
-      
-      
+    int n;
+    scanf("%d", &n);
+    int a[n];
+
+    int i;
+
+    i = 0;
+    while (i < n)
+    {
+        scanf("%d", &a[i]);
+        i++;
+    }
+
+    int low = a[0];
+    int posi = 1;
+
+    for (i = 0; i < n; i++)
+    {
+        if (a[i] < low)
+        {
+            low = a[i];
+            posi = i + 1;
+        }
+    }
+    printf("%d %d", low, posi);
     return 0;
 }
