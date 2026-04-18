@@ -1,0 +1,33 @@
+PseudoCode
+Start >>
+
+1. int n;
+scanf("%d",&n);
+
+2. int a[n];
+
+3. Getting Arrays Elements
+int i;
+for(i=0;i<n;i++){
+scanf("%d",&a[i]);
+}
+
+4. Declear two variable which is int low for lowest number and int posi for number position.
+int low = a[0]; // let the first index is the lowest number
+int posi = 1; // position is always start with 1.
+
+5. Run a for loop from a[i] to a[n-1] and try to find out the lowest number.
+And also update the low's value and summation the possition with elements index which is i
+    for (i = 0; i < n; i++)
+    {
+        if (a[i] < low)
+        {
+            low = a[i];
+            posi =  i + 1;
+
+        }
+    }
+
+6. printf("%d %d", low, posi);
+
+<< The end.
